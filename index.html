@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="./assets/js/script.js" defer></script>
+    <title>Home</title>
+
+</head>
+
+<body>
+    <header>
+        <img src="assets/source/img/logo.png" alt="logo">
+        <nav>
+            <a href="pages/produtos.html">PRODUTOS</a>
+            <a href="pages/sobre.html">SOBRE</a>
+            <a href="pages/contatos.html">CONTATOS</a>
+            <a href="pages/contatos.html">CURSOS</a>
+        </nav>
+        
+        <a href="user.html"><img src="assets/source/img/usuario.png" alt="User Icon" class="user-icon"></a>
+    </header>
+    
+    <div class="container">
+        <div class="banner" id="banner">
+            <section class="imagensBanner" id="imagensBanner">
+                <img class="img" src="assets/source/img/image4.png" alt="">
+                <img class="img" src="assets/source/img/image1.png" alt="">
+                <img class="img" src="assets/source/img/image2.png" alt="">
+                <img class="img" src="assets/source/img/image3.png" alt="">
+            </section>
+        </div>
+        <section class="produtos">
+            <h1>NOSSOS PRODUTOS</h1>
+            
+            <div class="card" onclick="abrirCard(1)">
+                <h2>Kits iniciantes</h2>
+                <p>Inclui papéis coloridos e instruções para 10 origamis básicos.</p>
+            </div>
+            
+            <div class="card" onclick="abrirCard(2)">
+                <h2>Kits Avançados</h2>
+                <p>Para quem quer desafios maiores, com papéis especiais e modelos complexos.</p>
+            </div>
+            
+            <div class="card" onclick="abrirCard(3)">
+                <h2>Origamis Prontos</h2>
+                <p>Peças decorativas montadas por nossos artesãos para presentear ou decorar ambientes.</p>
+            </div>
+            
+            <div class="card" onclick="abrirCard(4)">
+                <h2>Workshops Online</h2>
+                <p>Aulas ao vivo para aprender técnicas com nossos mestres de origami.</p>
+            </div>
+            
+            <div class="card" onclick="abrirCard(5)">
+                <h2>Papéis Especiais</h2>
+                <p>Variedade de papéis importados e nacionais para todos os tipos de projetos.</p>
+            </div>
+            
+            <div class="card" onclick="abrirCard(6)">
+                <h2>E-books Exclusivos</h2>
+                <p>Tutoriais passo a passo com modelos exclusivos da OrigamiMax.</p>
+            </div>
+            
+            <!-- Modal único que será atualizado com os dados do card clicado -->
+            <div class="card-after" id="card-after">
+                <div class="flex-cardAfeter">
+                    <button onclick="fecharCard()">X</button>
+                    <h2 id="h2-card">Título do Produto</h2>
+                </div>
+                <!-- New image container -->
+                <div class="modal-image-container">
+                    <img id="modal-image" src="" alt="Imagem do produto">
+                </div>
+                <p id="pCard">Descrição do produto...</p>
+            </div>
+            <div class="fundo-fosco" id="fundo-fosco"></div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="contatos">
+            <div class="info-contatos">
+                <h1>CONTATO</h1>
+                <div class="conteudo">
+                    <div class="img-footer">
+                        <img src="assets/source/img/LinkedIn.png" alt="linkedin">
+                        <img src="assets/source/img/Instagram.png" alt="instagram">
+                        <img src="assets/source/img/WhatsApp.png" alt="whatsapp">
+                        <img src="assets/source/img/Facebook.png" alt="facebook">
+                        <img src="assets/source/img/Gmail Logo.png" alt="gmail">
+                    </div>
+                    <div class="links-footer">
+                        <p>ORIGAMIMAX</p>
+                        <p>@ORIGAMIMAX</p>
+                        <p>(99) 99999 - 9999</p>
+                        <p>ORIGAMIMAX</p>
+                        <p>origamimax@gmail.com</p>
+                    </div>
+                </div>
+               
+            </div>
+            <div class="qrcode">
+                <img src="assets/source/img/qrcode.png" alt="QRCode">
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
